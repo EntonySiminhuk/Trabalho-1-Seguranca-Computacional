@@ -1,0 +1,8 @@
+Atividade pratica de Seguranca Computacional.
+Algoritmo: DES (Data Encryption Standard).
+Bloco de 64 bits, chave de 56 bits efetivos.
+Modo de operacao: CBC com IV aleatorio.
+Padding: PKCS#7.
+
+Se voce esta lendo esta frase depois de decriptografar,
+o round-trip funcionou: cifrar -> decifrar -> original.
